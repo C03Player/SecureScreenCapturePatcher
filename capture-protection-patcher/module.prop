@@ -1,0 +1,6 @@
+id=secure_screencapture_patcher
+name=Secure Screen Capture Patcher
+version=1.0
+versionCode=1
+author=C03
+description=Disables screenshot blackout by patching WindowState.isSecureLocked()
